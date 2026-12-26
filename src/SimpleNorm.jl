@@ -206,11 +206,7 @@ end
 function normp(x, p::Real)
     T = float(real(eltype(x)))
 
-    if p == 1
-        return norm1(x)
-    elseif p == 2
-        return norm2(x)
-    elseif isinf(p)
+    if isinf(p)
         return normInf(x)
     end
 
