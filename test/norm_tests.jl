@@ -27,6 +27,7 @@ using Test
     # Negative infinity norm
     @test norm(v1, -Inf) ≈ 3.0
     @test norm(v2, -Inf) ≈ 1.0
+    @test norm(v3, -Inf) == 0.0
 
     # 0-norm (counting non-zeros)
     @test norm(v1, 0) == 2.0

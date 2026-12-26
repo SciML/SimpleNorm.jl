@@ -169,10 +169,6 @@ function norm2(x)
 end
 
 function normInf(x)
-    if isempty(x)
-        return float(abs(zero(eltype(x))))
-    end
-
     m = abs(first(x))
     for xi in x
         m = max(m, abs(xi))
@@ -181,10 +177,6 @@ function normInf(x)
 end
 
 function normMinusInf(x)
-    if isempty(x)
-        return float(abs(zero(eltype(x))))
-    end
-
     m = abs(first(x))
     for xi in x
         m = min(m, abs(xi))
